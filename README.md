@@ -1,16 +1,33 @@
-## Hi there 👋
+# Babak Khorramfar
 
-<!--
-**babak-khorramfar/babak-khorramfar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder of Axiora · Digital Product Builder · AI Solutions & Business Automation**
 
-Here are some ideas to get you started:
+I help businesses turn operational challenges into practical digital products, web solutions, and AI-assisted workflows. My background includes over 14 years of WordPress and web solutions experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Digital product strategy, discovery, prototyping, and delivery
+- AI-assisted software development, AI agents, and business process automation
+- WordPress, WooCommerce, web applications, and systems integration
+- Technical project coordination, quality assurance, and deployment workflows
+
+## Selected work
+
+| Project | Focus |
+| --- | --- |
+| [Axiora](https://axiora.ir) | Digital products, automation, and technology solutions |
+| [FaktorYar](https://faktoryar.axiora.ir) | A Persian-language invoicing and business document SaaS |
+| [Interactive Map](https://github.com/babak-khorramfar/interactive-map) | An interactive world-map component with light/dark mode and country tooltips |
+| [PDFConverter](https://github.com/babak-khorramfar/PDFConverter) | An offline desktop utility for PDF and image conversion |
+
+My recent commercial work includes web applications, business automation, and product delivery. Client and proprietary source code is kept private; this profile features selected public work.
+
+## Technologies and workflows
+
+WordPress · WooCommerce · PHP · Laravel · JavaScript · Next.js · Python · GitHub · GitHub Actions
+
+I use AI-assisted development workflows alongside requirements definition, testing, iterative review, and deployment.
+
+## Connect
+
+[Website](https://axiora.ir) · [LinkedIn](https://www.linkedin.com/in/babak-khorramfar/)
