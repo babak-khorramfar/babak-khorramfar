@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="title description">
+  <title id="title">Babak Khorramfar, founder of Axiora</title>
+  <desc id="description">A blue terminal-inspired header for a digital product builder working in web products, automation and AI workflows.</desc>
+  <rect x="1" y="1" width="958" height="230" rx="18" fill="#101a30" stroke="#304462" stroke-width="2"/>
+  <path d="M2 42h956" stroke="#304462"/>
+  <circle cx="23" cy="22" r="4" fill="#f3a5a0"/><circle cx="38" cy="22" r="4" fill="#f5d295"/><circle cx="53" cy="22" r="4" fill="#7dd9c3"/>
+  <text x="74" y="26" fill="#a9bfe2" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13">axiora / profile</text>
+  <g stroke="#263b59" fill="none">
+    <path d="M710 64v145M735 64v145M760 64v145M785 64v145M810 64v145M835 64v145M860 64v145M885 64v145M910 64v145M935 64v145"/>
+    <path d="M710 83h225M710 108h225M710 133h225M710 158h225M710 183h225M710 208h225"/>
+  </g>
+  <path d="M753 186l47-81 48 81m-77-30h58m19 30 47-81" stroke="#6daaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="895" cy="105" r="5" fill="#71e0ce"/>
+  <circle cx="753" cy="186" r="4" fill="#71e0ce"/>
+  <path d="m31 81 8 6-8 6m14 0h9" fill="none" stroke="#71e0ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="67" y="93" fill="#88b8ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17">Founder of Axiora</text>
+  <text x="29" y="146" fill="#f1f6ff" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="50" font-weight="700">Babak Khorramfar</text>
+  <text x="31" y="188" fill="#c6d6ef" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17">Digital products / web solutions / automation</text>
+</svg>
