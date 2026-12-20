@@ -8,7 +8,7 @@ I’m the founder of [Axiora](https://axiora.ir). I build digital products and h
 
 My role spans product discovery, prototyping, technical delivery, and hands-on QA. I use AI-assisted workflows to move faster, then test the parts people depend on: payments, exports, permissions, and mobile usability.
 
-[Axiora ↗](https://axiora.ir) · [LinkedIn ↗](https://www.linkedin.com/in/babak-khorramfar/) · [Selected work ↓](#selected-work)
+[Axiora ↗](https://axiora.ir) · [LinkedIn ↗](https://www.linkedin.com/in/babak-khorramfar/) · [Selected work ↓](#selected-work) · [Support my work ↗](https://donofa.com/babak_khorramfar)
 
 ## Selected work
 
