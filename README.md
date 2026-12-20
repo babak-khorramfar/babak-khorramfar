@@ -1,33 +1,38 @@
-# Babak Khorramfar
+<p align="center">
+  <img src="./assets/axiora-profile-header.svg" width="100%" alt="Babak Khorramfar, founder of Axiora. Digital products, web solutions, and automation." />
+</p>
 
-**Founder of Axiora · Digital Product Builder · AI Solutions & Business Automation**
+# Hi, I’m Babak Khorramfar
 
-I help businesses turn operational challenges into practical digital products, web solutions, and AI-assisted workflows. My background includes over 14 years of WordPress and web solutions experience.
+I’m the founder of [Axiora](https://axiora.ir). I build digital products and help small and medium-sized businesses put AI and automation to work. I started in WordPress and have spent 14+ years working on web projects.
 
-## What I do
+My role spans product discovery, prototyping, technical delivery, and hands-on QA. I use AI-assisted workflows to move faster, then test the parts people depend on: payments, exports, permissions, and mobile usability.
 
-- Digital product strategy, discovery, prototyping, and delivery
-- AI-assisted software development, AI agents, and business process automation
-- WordPress, WooCommerce, web applications, and systems integration
-- Technical project coordination, quality assurance, and deployment workflows
+[Axiora ↗](https://axiora.ir) · [LinkedIn ↗](https://www.linkedin.com/in/babak-khorramfar/) · [Selected work ↓](#selected-work)
 
 ## Selected work
 
-| Project | Focus |
-| --- | --- |
-| [Axiora](https://axiora.ir) | Digital products, automation, and technology solutions |
-| [FaktorYar](https://faktoryar.axiora.ir) | A Persian-language invoicing and business document SaaS |
-| [Interactive Map](https://github.com/babak-khorramfar/interactive-map) | An interactive world-map component with light/dark mode and country tooltips |
-| [PDFConverter](https://github.com/babak-khorramfar/PDFConverter) | An offline desktop utility for PDF and image conversion |
+| Project | What it does | Status |
+| --- | --- | --- |
+| [FaktorYar](https://faktoryar.axiora.ir/) | Persian-language invoicing and quotes, PDF exports, and payment follow-up for small businesses. | Live product |
+| [Rasta](https://apprasta.ir/) | A Persian personal finance app for expenses, accounts, assets, and recurring obligations. | Live product |
+| [Maskan Plus](#maskan-plus) | An Iranian real estate agency prototype for property listings, voice-assisted data entry, and simple client tracking. | Paused prototype |
+| [JobTrail](https://github.com/babak-khorramfar/JobTrail) | My fork of [Mansour Kalagar’s local-first job application tracker](https://github.com/kalagar/JobTrail). | Public open-source fork |
 
-My recent commercial work includes web applications, business automation, and product delivery. Client and proprietary source code is kept private; this profile features selected public work.
+### Maskan Plus
 
-## Technologies and workflows
+The prototype explored whether an agent could describe a property out loud, then review and complete a structured listing instead of typing from scratch. It isn’t available as a live service right now.
 
-WordPress · WooCommerce · PHP · Laravel · JavaScript · Next.js · Python · GitHub · GitHub Actions
+## Toolbox
 
-I use AI-assisted development workflows alongside requirements definition, testing, iterative review, and deployment.
+- **Web:** WordPress, WooCommerce, PHP, Laravel, React, Next.js
+- **Automation:** AI-assisted workflows, APIs, and integrations
+- **Delivery:** GitHub, GitHub Actions, browser QA, and release verification
 
-## Connect
+## How I work
 
-[Website](https://axiora.ir) · [LinkedIn](https://www.linkedin.com/in/babak-khorramfar/)
+- Start by watching how people do the work today.
+- Build the shortest useful version and test it on a real workflow.
+- Check empty states, slow connections, and the paths where things go wrong, not only the demo.
+
+Client and proprietary source code stays private. The table links to product sites, a project note, and the public JobTrail fork rather than private repositories.
