@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/axiora-profile-header.svg" width="100%" alt="Babak Khorramfar, founder of Axiora. Digital products, web solutions, and automation." />
+  <img src="./assets/axiora-profile-header.svg" width="100%" alt="Babak Khorramfar, founder of Axiora. Technology entrepreneur and digital product builder with 14+ years of web project experience." />
 </p>
 
 # Hi, I’m Babak Khorramfar
@@ -15,6 +15,7 @@ My role spans product discovery, prototyping, technical delivery, and hands-on Q
 | Project | What it does | Status |
 | --- | --- | --- |
 | [FaktorYar](https://faktoryar.axiora.ir/) | Persian-language invoicing and quotes, PDF exports, and payment follow-up for small businesses. | Live product |
+| [Jelotar](https://jelotar.net/) | AI-assisted website monitoring and management tools for site owners. | In development |
 | [Rasta](https://apprasta.ir/) | A Persian personal finance app for expenses, accounts, assets, and recurring obligations. | Live product |
 | [Maskan Plus](#maskan-plus) | An Iranian real estate agency prototype for property listings, voice-assisted data entry, and simple client tracking. | Paused prototype |
 | [JobTrail](https://github.com/babak-khorramfar/JobTrail) | My fork of [Mansour Kalagar’s local-first job application tracker](https://github.com/kalagar/JobTrail). | Public open-source fork |
